@@ -1,0 +1,2 @@
+OSSEC is an open source program which can be used for implementing File Integrity monitoring. This solution would help to comply with PCI DSS. 
+Also, logs can easily be shipped  to any SIEM solution using a syslog server which can generate FIM reports for the clients.
